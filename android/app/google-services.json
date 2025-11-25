@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "581540387130",
+    "project_id": "tyagihomeoclinicghaziabad",
+    "storage_bucket": "tyagihomeoclinicghaziabad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:581540387130:android:f413fdb1253b549c28d803",
+        "android_client_info": {
+          "package_name": "com.example.tyagi_homeo_clinic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDweSRNz5ADncgjvBDbp2o9insiLWjtoHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
